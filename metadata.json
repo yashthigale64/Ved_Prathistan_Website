@@ -1,0 +1,6 @@
+{
+  "name": "Shri Omkareshwar Pratishthan",
+  "description": "Official bilingual website of Shri Omkareshwar Pratishthan & Shri Sadguru Omkarnath Ved Vidyalaya, Parbhani — preserving Vedic heritage, Gurukul education, Goseva, and Annadan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
